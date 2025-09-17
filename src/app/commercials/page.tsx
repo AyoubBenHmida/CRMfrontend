@@ -142,7 +142,7 @@ export default function CommercialsPage() {
                 color="info"
                 onClick={() => {
                   setSelectedCommercial(c);
-                  setOpenDetailDialog(true);
+                  setOpenDetailDrawer(true);
                 }}
               >
                 <InfoIcon />
